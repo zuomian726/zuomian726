@@ -9,6 +9,7 @@
 <p align="center">
   <strong><a href="https://github.com/zuomian726/kuakua-youli">KuaKua · 夸夸有理！</a></strong><br>
   5,500 compliments in Mandarin, even for a day spent on the couch.<br>
-  <a href="https://apps.apple.com/app/id6847389127"><strong>App Store</strong></a> (free in supported regions) ·
+  <a href="https://zuomian726.github.io/kuakua-youli/ios/?lang=en"><strong>App Store · Download &amp; QR codes</strong></a> ·
+  <a href="https://apps.apple.com/us/app/kuakua-mandarin-compliments/id6847389127">US App Store ↗</a> ·
   <a href="https://zuomian726.github.io/kuakua-youli/play/">Try it in your browser</a>
 </p>
